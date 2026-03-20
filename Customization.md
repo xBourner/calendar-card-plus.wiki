@@ -12,3 +12,6 @@
   - **Show Date** - shows the actual date when the event is happening
   - **Dark Mode** - shows a dark calendar instaed white
   - **Show upcoming events** - lets you define period in which events are shown. default is until the end of day
+
+ - **Global Color** - will change the top color of the calendar icon
+ - **Background Color** - will change the backgorund of **all** event items
