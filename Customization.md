@@ -18,6 +18,7 @@
 
 
 <img width="505" height="235" alt="image" src="https://github.com/user-attachments/assets/32732a9b-f870-4c19-b2ad-650674b661cb" />
+
  - **Show/Hide** - you can hide individual calendars. at default all are shown
  - **Color** - will change the top color of the individual calendar icon
  - **Background Color** - will change the backgorund of the individual event item
